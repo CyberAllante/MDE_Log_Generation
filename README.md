@@ -2,6 +2,7 @@
 # 🧠 MDE Log Generation & Advanced Hunting
 
 Hands-on project demonstrating **PowerShell-based activity simulation** and **log visibility validation** in **Microsoft Defender for Endpoint (MDE)**.  
+
 This exercise focuses on generating telemetry for **DeviceFileEvents**, **DeviceProcessEvents**, **DeviceNetworkEvents**, and **DeviceEvents** tables — simulating analyst workflows and verifying ingestion in the **Advanced Hunting** interface.
 
 ---
